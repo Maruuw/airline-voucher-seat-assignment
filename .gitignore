@@ -1,0 +1,30 @@
+# Dependencies
+/frontend/node_modules
+/backend/vendor
+
+# Environment files
+/backend/.env
+
+# SQLite database
+/backend/database/*.db
+
+# Compiled/build output
+/frontend/dist
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+
+# Laravel specific
+/backend/storage/*.key
+/backend/storage/framework/cache/data/*
+/backend/storage/framework/sessions/*
+/backend/storage/framework/views/*
+/backend/.phpunit.result.cache
+
+# Composer
+composer.phar
